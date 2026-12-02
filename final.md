@@ -1,6 +1,6 @@
 # Final summary: FinDocGPT (AkashX.ai hackathon challenge)
 
-This file answers common interview questions about this project in plain English. The facts come from the code, the challenge PDF, and the commit history in this repo.
+This file explains the whole project in plain English: what it does, how it works, what I tried, and what the results are. The facts come from the code, the challenge PDF, and the commit history in this repo.
 
 ## 1. Summary
 
